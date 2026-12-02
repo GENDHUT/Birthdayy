@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e9">
+  <meta name="description" content="A little birthday surprise, made with love.">
+  <title>For You, Sayang ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Kembali ke awal">for you<span>♡</span></a>
+    <div class="topbar-right">
+      <span class="date-label">03 DECEMBER 2026</span>
+      <button class="music-button" id="musicToggle" type="button" aria-label="Putar musik">
+        <span class="music-icon">♫</span><span id="musicLabel">Our song</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- OPENING -->
+    <section class="screen opening active" id="home" aria-labelledby="openingTitle">
+      <div class="opening-content">
+        <p class="eyebrow reveal">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+        <div class="envelope-wrap reveal delay-1">
+          <button class="envelope" id="openEnvelope" type="button" aria-label="Buka amplop">
+            <span class="envelope-back"></span>
+            <span class="letter-peek">For my<br>Sayang</span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-front"></span>
+            <span class="wax-seal">♡</span>
+          </button>
+        </div>
+        <h1 id="openingTitle" class="opening-title reveal delay-2">Someone has a<br><em>little surprise</em><br>waiting for her.</h1>
+        <p class="muted opening-copy reveal delay-3">Made with love, from miles away.</p>
+        <button class="text-button reveal delay-3" id="openTextButton" type="button">Open your letter <span>↗</span></button>
+      </div>
+      <span class="vertical-note">A DAY MADE JUST FOR YOU</span>
+    </section>
+
+    <!-- HERO -->
+    <section class="screen hero-section" id="birthday">
+      <div class="hero-inner">
+        <p class="eyebrow">TODAY IS ALL ABOUT YOU · 03.12.2026</p>
+        <h2 class="hero-title">Happy Birthday,<br><em>my dearest Sayang.</em></h2>
+        <p class="hero-subtitle">Jarak mungkin memisahkan kita hari ini,<br>but my heart is right there celebrating you.</p>
+        <div class="hero-photo photo-frame">
+          <img src="assets/images/our-photo-1.webp" alt="Foto kenangan kalian" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+          <!-- <span class="placeholder-label">YOUR FAVORITE PHOTO GOES HERE</span> -->
+          <span class="photo-caption">my favorite person, in my favorite memories.</span>
+        </div>
+        <button class="round-link" data-go="memories" type="button">A little trip down memory lane <span>↓</span></button>
+      </div>
+      <span class="section-number">01 / 05</span>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="screen memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER ONE · OUR LITTLE WORLD</p>
+        <h2>Moments I'd <em>keep forever.</em></h2>
+        <p class="muted">Some moments become memories. Some memories become home.</p>
+      </div>
+      <div class="memory-grid">
+        <button class="memory-card memory-large" data-memory="1" type="button">
+          <div class="memory-image"><img src="assets/images/our-photo-2.webp" alt="Kenangan pertama" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+            <!-- <span class="placeholder-label">ADD PHOTO 02</span></div> -->
+          <span class="memory-meta">01 — A favorite moment</span>
+          <span class="memory-title">The little things.</span>
+        </button>
+        <button class="memory-card memory-offset" data-memory="2" type="button">
+          <div class="memory-image"><img src="assets/images/our-photo-2.jpeg  " alt="Kenangan kedua" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+            <!-- <span class="placeholder-label">ADD PHOTO 03</span></div> -->
+          <span class="memory-meta">02 — A day to remember</span>
+          <span class="memory-title">Just us, being us.</span>
+        </button>
+        <button class="memory-card" data-memory="3" type="button">
+          <div class="memory-image"><img src="assets/images/our-photo-4.jpeg" alt="Kenangan ketiga" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+            <!-- <span class="placeholder-label">ADD PHOTO 04</span></div> -->
+          <span class="memory-meta">03 — Still makes me smile</span>
+          <span class="memory-title">A memory I replay.</span>
+        </button>
+      </div>
+      <p class="memory-hint">Psst… tap each photo. There's a little note for you.</p>
+      <button class="round-link" data-go="reasons" type="button">There is more <span>↓</span></button>
+      <span class="section-number">02 / 05</span>
+    </section>
+
+    <!-- REASONS -->
+    <section class="screen reasons-section" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER TWO · A FEW LITTLE REASONS</p>
+        <h2>Things I adore <em>about you.</em></h2>
+        <p class="muted">Tap a card. I could write a thousand more.</p>
+      </div>
+      <div class="reason-grid">
+        <button class="reason-card" type="button"><span class="reason-index">01</span><span class="reason-front">Your smile</span><span class="reason-back">It makes even an ordinary day feel special. ♡</span></button>
+        <button class="reason-card" type="button"><span class="reason-index">02</span><span class="reason-front">Your little stories</span><span class="reason-back">I love listening, even when the story goes everywhere.</span></button>
+        <button class="reason-card" type="button"><span class="reason-index">03</span><span class="reason-front">The way you care</span><span class="reason-back">You make me feel loved in ways you might not notice.</span></button>
+        <button class="reason-card" type="button"><span class="reason-index">04</span><span class="reason-front">Simply being you</span><span class="reason-back">No grand reason. Just you. And that's everything.</span></button>
+      </div>
+      <button class="round-link" data-go="letter" type="button">One thing I really want to say <span>↓</span></button>
+      <span class="section-number">03 / 05</span>
+    </section>
+
+    <!-- LETTER -->
+    <section class="screen letter-section" id="letter">
+      <div class="letter-layout">
+        <div class="letter-intro">
+          <p class="eyebrow">CHAPTER THREE · FROM MY HEART TO YOURS</p>
+          <h2>A letter,<br><em>just for you.</em></h2>
+          <p class="muted">Take your time. This one's personal.</p>
+          <button class="outline-button" id="revealLetter" type="button">Read my letter <span>↗</span></button>
+        </div>
+        <article class="letter-paper" id="letterPaper">
+          <div class="letter-topline"><span>03 · 12 · 2026</span><span>♡</span></div>
+          <p class="letter-greeting">To my dearest Sayang,</p>
+          <div class="letter-body" id="letterBody">
+            <p>Happy birthday, love.</p>
+            <p>Kalau hari ini aku bisa ada tepat di sampingmu, I would hold your hand, look into your eyes, and tell you how grateful I am that you exist.</p>
+            <p>Untuk sekarang, biarkan halaman kecil ini jadi cara sederhanaku memelukmu dari jauh. Semoga tahun ini membawa banyak alasan untuk tersenyum, keberanian untuk mengejar semua impianmu, dan kebahagiaan yang selalu menemukan jalan pulang kepadamu.</p>
+            <p>Thank you for being you. Thank you for letting me be part of your story. No matter how many miles are between us, you're always close to my heart.</p>
+            <p>I love you, more than this little website could ever say.</p>
+          </div>
+          <p class="letter-sign">Yours, always. <span>♡</span></p>
+        </article>
+      </div>
+      <button class="round-link" data-go="finale" type="button">There's one last thing… <span>↓</span></button>
+      <span class="section-number">04 / 05</span>
+    </section>
+
+    <!-- FINALE -->
+    <section class="screen finale-section" id="finale">
+      <div class="finale-content">
+        <p class="eyebrow">CHAPTER FOUR · MAKE A WISH</p>
+        <h2>One more wish<br><em>for your beautiful year.</em></h2>
+        <p class="muted">Close your eyes, make a wish, then tap the candle.</p>
+        <div class="cake-wrap">
+          <div class="flame" id="flame" aria-label="Lilin menyala">✦</div>
+          <button class="candle" id="blowCandle" type="button" aria-label="Tiup lilin"></button>
+          <div class="cake-top"></div><div class="cake-body"><span>for you, Sayang</span></div><div class="cake-plate"></div>
+        </div>
+        <p class="wish-message" id="wishMessage" aria-live="polite">Make a wish, birthday girl.</p>
+        <div class="final-message hidden" id="finalMessage">
+          <p class="eyebrow">AND MY WISH IS…</p>
+          <h3>More tomorrows<br>with you. <span>♡</span></h3>
+          <p>Happy birthday, Sayang. Until I can celebrate beside you, here's a little piece of my heart.</p>
+          <p class="final-sign">With all my love.</p>
+        </div>
+        <button class="secret-trigger" id="secretTrigger" type="button" aria-label="Sebuah rahasia">♡</button>
+        <p class="secret-note hidden" id="secretNote">P.S. I still remember the first Indian song you introduced to me — Gerua. Now it carries a little piece of us. ♡</p>
+        <button class="restart-button" id="restartButton" type="button">Read it all again ↺</button>
+      </div>
+      <span class="section-number">05 / 05</span>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>MADE WITH LOVE, FROM MY SIDE OF THE WORLD</span><span>♡</span></footer>
+
+  <audio id="birthdaySong" src="assets/music/gerua.mp3" preload="none" loop></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="memory-modal" id="memoryModal" role="dialog" aria-modal="true" aria-label="Pesan kenangan">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Tutup">×</button>
+    <p class="eyebrow">A LITTLE MEMORY</p>
+    <p class="modal-message" id="modalMessage"></p>
+    <span class="modal-heart">♡</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
